@@ -4,11 +4,39 @@
   <meta charset="utf-8">
   <title>Polygon Hive Documentation</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="canonical" href="gaspals/">
-  <meta http-equiv="refresh" content="0; url=gaspals/">
-  <script>location.replace("gaspals/" + location.hash);</script>
+  <meta name="description" content="Documentation for Polygon Hive projects: GASPALS and Lyra GASPALS.">
+  <link rel="icon" href="gaspals/assets/images/logo.png">
+  <style>
+    :root { color-scheme: light dark; --bg: #ffffff; --fg: #1d1d22; --muted: #5c5c66; --card: #f5f5f8; --line: #e2e2ea; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #1e2029; --fg: #e6e6ee; --muted: #a3a3b2; --card: #272a35; --line: #363a48; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+           background: var(--bg); color: var(--fg); font: 16px/1.5 "Inter", system-ui, -apple-system, "Segoe UI", sans-serif; }
+    main { width: min(40rem, 100% - 2rem); padding: 2rem 0; }
+    h1 { font-size: 1.6rem; font-weight: 600; margin: 0 0 .25rem; }
+    p.lead { color: var(--muted); margin: 0 0 1.75rem; }
+    a.card { display: block; text-decoration: none; color: inherit; background: var(--card); border: 1px solid var(--line);
+             border-left: 6px solid var(--accent); border-radius: 8px; padding: 1.1rem 1.25rem; margin-bottom: 1rem; }
+    a.card:hover, a.card:focus-visible { border-color: var(--accent); outline: none; }
+    a.card strong { display: block; font-size: 1.15rem; color: var(--accent); }
+    a.card span { color: var(--muted); }
+    .gaspals { --accent: #7a35c4; }
+    .lyra { --accent: #1a4f9e; }
+    @media (prefers-color-scheme: dark) { .gaspals { --accent: #c58bff; } .lyra { --accent: #8bc0ff; } }
+  </style>
 </head>
 <body>
-  <p><a href="gaspals/">GASPALS documentation</a></p>
+  <main>
+    <h1>Polygon Hive Documentation</h1>
+    <p class="lead">Pick a project.</p>
+    <a class="card gaspals" href="gaspals/">
+      <strong>GASPALS</strong>
+      <span>Game Animation Sample with ALS-style overlay layering for Unreal Engine 5.8.</span>
+    </a>
+    <a class="card lyra" href="lyra/">
+      <strong>Lyra GASPALS</strong>
+      <span>Epic's Lyra sample game on GASPALS pawns, Mover and CMC, for Unreal Engine 5.8.</span>
+    </a>
+  </main>
 </body>
 </html>
